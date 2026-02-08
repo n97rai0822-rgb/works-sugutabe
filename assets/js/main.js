@@ -35,14 +35,11 @@
 
 
     // Q&A
-    var qandaItem = $('.qanda__item');
-    var qanaTxt = $('.qanda__txt');
-    var qanaTopic = $('.qanda__topic');
+    $('.qanda__item').on('click', function() {
+    // クリックした要素内の .qanda__txt を toggle
+    $(this).find('.qanda__txt').slideToggle(400);
 
-    $(qandaItem).on('click',function(){
-        qanaTxt.slideToggle(400);
-        qanaTopic.toggleClass('active');
+    // クリックした要素内の .qanda__topic を toggle
+    $(this).find('.qanda__topic').toggleClass('active');
     });
-
-    console.log(navList);
 }
